@@ -1,9 +1,9 @@
-# FMX Internet - Improved Website
+# NexGen Internet - Improved Website
 
 ## Overview
-This is an improved version of the FMX Internet website with modern design, better user experience, and enhanced functionality while preserving all original content and information.
+This is an improved version of the NexGen Internet website with modern design, better user experience, and enhanced functionality while preserving all original content and information.
 
-**Domain**: getintofm.shop
+**Domain**: nexgeninternet.com
 
 ## Features
 - **Modern Design**: Clean, professional layout with gradient backgrounds and smooth animations
@@ -65,9 +65,9 @@ This is an improved version of the FMX Internet website with modern design, bett
 - Mobile browsers
 
 ## Contact Information
-- **Domain**: getintofm.shop
+- **Domain**: nexgeninternet.com
 - **Phone**: (888) 609-9545
-- **Email**: support@getintofm.shop
+- **Email**: support@nexgeninternet.com
 - **Address**: 3902 Penn Mar Ave, El Monte, CA 91732, USA
 
 ## Services Offered

@@ -600,6 +600,72 @@ body {
     padding: 2rem;
 }
 
+/* Radio Visual Styles for Services Section */
+.service-image .radio-visual {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    border-radius: 15px;
+}
+
+.service-image .radio-wave {
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+}
+
+.service-image .wave {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid #2563eb;
+    animation: radioWave 2s ease-in-out infinite;
+}
+
+.service-image .wave-1 {
+    width: 100%;
+    height: 100%;
+    animation-delay: 0s;
+}
+
+.service-image .wave-2 {
+    width: 80%;
+    height: 80%;
+    top: 10%;
+    left: 10%;
+    animation-delay: 0.5s;
+}
+
+.service-image .wave-3 {
+    width: 60%;
+    height: 60%;
+    top: 20%;
+    left: 20%;
+    animation-delay: 1s;
+}
+
+.service-image .radio-icon {
+    position: relative;
+    z-index: 2;
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.service-image .radio-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
 /* Footer */
 .footer {
     background: #1f2937;
@@ -2067,10 +2133,463 @@ html {
     margin: 0 auto;
 }
 
-/* Responsive Design for Terms and Conditions Page */
+/* Radio FM Page Styles */
+.radio-fm-main {
+    padding: 120px 0 80px;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.radio-fm-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Radio Hero Section */
+.radio-hero-section {
+    background: white;
+    padding: 4rem;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1);
+    margin-bottom: 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.radio-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(29, 78, 216, 0.05) 100%);
+    z-index: 1;
+}
+
+.radio-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.radio-hero-text h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.radio-hero-text p {
+    font-size: 1.2rem;
+    color: #4b5563;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.radio-features-preview {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.feature-preview {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+.feature-preview i {
+    font-size: 1.1rem;
+}
+
+/* Radio Visual */
+.radio-hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.radio-visual {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.radio-wave {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.wave {
+    position: absolute;
+    border-radius: 50%;
+    border: 3px solid #2563eb;
+    animation: radioWave 2s ease-in-out infinite;
+}
+
+.wave-1 {
+    width: 100%;
+    height: 100%;
+    animation-delay: 0s;
+}
+
+.wave-2 {
+    width: 80%;
+    height: 80%;
+    top: 10%;
+    left: 10%;
+    animation-delay: 0.5s;
+}
+
+.wave-3 {
+    width: 60%;
+    height: 60%;
+    top: 20%;
+    left: 20%;
+    animation-delay: 1s;
+}
+
+@keyframes radioWave {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.1);
+    }
+}
+
+.radio-icon {
+    position: relative;
+    z-index: 2;
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+}
+
+.radio-icon i {
+    font-size: 3rem;
+    color: white;
+}
+
+/* Radio Features Section */
+.radio-features-section {
+    margin-bottom: 4rem;
+}
+
+.radio-features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.radio-feature-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.radio-feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(29, 78, 216, 0.05) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.radio-feature-card:hover::before {
+    opacity: 1;
+}
+
+.radio-feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    border-color: #2563eb;
+}
+
+.radio-feature-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.3);
+    position: relative;
+    z-index: 2;
+    transition: transform 0.3s ease;
+}
+
+.radio-feature-card:hover .radio-feature-icon {
+    transform: scale(1.1);
+    box-shadow: 0 20px 45px rgba(37, 99, 235, 0.4);
+}
+
+.radio-feature-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.radio-feature-card h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.radio-feature-card p {
+    color: #4b5563;
+    line-height: 1.6;
+    font-size: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Stations Preview Section */
+.stations-preview-section {
+    margin-bottom: 4rem;
+}
+
+.stations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.station-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.station-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(29, 78, 216, 0.05) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.station-card:hover::before {
+    opacity: 1;
+}
+
+.station-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border-color: #2563eb;
+}
+
+.station-logo {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+    position: relative;
+    z-index: 2;
+    transition: transform 0.3s ease;
+}
+
+.station-card:hover .station-logo {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+}
+
+.station-logo i {
+    font-size: 1.8rem;
+    color: white;
+}
+
+.station-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.station-card p {
+    color: #4b5563;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    position: relative;
+    z-index: 2;
+}
+
+.station-frequency {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+}
+
+/* Responsive Design for Radio FM Page */
 @media (max-width: 768px) {
-    .terms-conditions-main {
+    .radio-fm-main {
         padding: 100px 0 60px;
+    }
+    
+    .radio-hero-section {
+        padding: 2rem;
+        margin: 0 -20px 3rem;
+        border-radius: 15px;
+    }
+    
+    .radio-hero-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .radio-hero-text h2 {
+        font-size: 2rem;
+    }
+    
+    .radio-features-preview {
+        justify-content: center;
+    }
+    
+    .radio-visual {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .radio-icon {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .radio-icon i {
+        font-size: 2.5rem;
+    }
+    
+    .radio-features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .radio-feature-card {
+        padding: 2rem;
+    }
+    
+    .stations-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .station-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .radio-hero-section {
+        padding: 1.5rem;
+    }
+    
+    .radio-hero-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .radio-features-preview {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .feature-preview {
+        padding: 0.5rem 1rem;
+        font-size: 0.8rem;
+    }
+    
+    .radio-visual {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .radio-icon {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .radio-icon i {
+        font-size: 2rem;
+    }
+    
+    .radio-feature-card {
+        padding: 1.5rem;
+    }
+    
+    .stations-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .station-card {
+        padding: 1rem;
     }
 }
 
