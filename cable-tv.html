@@ -16,6 +16,46 @@
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Protection Scripts -->
+    <meta name="robots" content="noindex, nofollow">
+    <script>
+        // Block right-click
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        
+        // Block F12 and DevTools
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && e.key === 'I') || 
+                (e.ctrlKey && e.shiftKey && e.key === 'C') || (e.ctrlKey && e.key === 'U')) {
+                e.preventDefault();
+                alert('Демо-версия. Код недоступен для просмотра.');
+                return false;
+            }
+        });
+        
+        // Block text selection
+        document.addEventListener('selectstart', e => e.preventDefault());
+        document.addEventListener('dragstart', e => e.preventDefault());
+        
+        // Add watermark
+        window.addEventListener('load', function() {
+            const watermark = document.createElement('div');
+            watermark.innerHTML = 'DEMO VERSION - NOT FOR COMMERCIAL USE';
+            watermark.style.cssText = `
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%) rotate(-45deg);
+                font-size: 2rem;
+                color: rgba(255,0,0,0.1);
+                pointer-events: none;
+                z-index: 1000;
+                font-weight: bold;
+                user-select: none;
+            `;
+            document.body.appendChild(watermark);
+        });
+    </script>
 </head>
 <body>
     <!-- Header -->
